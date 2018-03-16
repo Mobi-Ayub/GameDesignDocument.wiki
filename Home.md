@@ -24,6 +24,8 @@
 ***
 
 # Assets
-
+1.One background image for the game.
+2.Sound effect when the snake eat a food.
+3.Sound effect when the snake hit the wall.
 
 ***
