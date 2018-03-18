@@ -20,7 +20,7 @@ The game starts with an initial screen which is also the only screen of the snak
 
 
 ***
-
+![Gameplay](s1.png)
 # Gameplay
 The snake are freely to move anywhere within the box. The change of directions will start from the head of the snake. 
 Player will gain 1 points for each food eaten, as a result the snake will grow longer.
