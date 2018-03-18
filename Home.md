@@ -11,8 +11,7 @@
 # Game screens and flow
 
 
-![](wiki/SnakeGameFlow.jpg)
-![](wiki/snakes.jpg)
+![Flow](Snake.jpg)
 
 The game starts with an initial screen which is also the only screen of the snake game. There are two buttons in the screen. One of them is start and pause button and the other one is dare button. When the user presses the start/pause button the game begins or, gets paused. The dare button is for level up in the game which is basically adding more food for the snake. It gives random pop up message and then allows the user to level up or, add more food. Initially the previous game score is saved on the screen. Then there are two different ways the game ends which are hitting the wall and self-hitting. While playing the game the user can also level up by pressing the dare button but the game would not get paused and it will show pop up message. 
 
