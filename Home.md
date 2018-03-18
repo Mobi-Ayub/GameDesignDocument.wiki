@@ -5,7 +5,7 @@
 ***
 
 # Overview of the gameplay
-
+![](wiki/SnakeGameFlow.png)
 ***
 
 # Game screens and flow
