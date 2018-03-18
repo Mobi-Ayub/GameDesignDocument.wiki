@@ -9,7 +9,7 @@
 ***
 
 # Game screens and flow
-
+![Snakes](Snakegameflow.png)
 ![](wiki/SnakeGameFlow2.png)
 ![SnakeGameFlow](![](wiki/SnakeGameFlow.png))
 
