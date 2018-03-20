@@ -6,14 +6,11 @@ The title of the project is _**'Snake'**_.
 This project is being undertaken by students of Team 3 in
 'Development Project 1: Tools and Practices' members of 
 Team 3 are:
-	1. Mubashir
-	2. Tasdid
-	3. Marcus
-	4. Chun Wei
-	5. Li Wei
-
 1. Mubashir
 2. Tasdid
+3. Marcus
+4. Chun Wei
+5. Li Wei
 
 ***
 
