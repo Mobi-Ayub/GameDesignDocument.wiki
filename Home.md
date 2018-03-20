@@ -1,7 +1,6 @@
 # Team and Title Details
 
 ![](wiki/flower.jpg)
-[Image]
 
 The title of the project is _**Snake**_. 
 This project is being undertaken by students of **Team 3** in
@@ -17,6 +16,8 @@ _Development Project 1: Tools and Practices_ members of Team 3 are:
 # Overview of the gameplay
 
 ## Description and Overview
+
+[Image]
 
 The game _**Snake**_ is based on an old platform game played on Nokia phones in the 90s. 
 It has no story and the game itself has the player controlling a 'Snake' which can be moved around. 
