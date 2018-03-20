@@ -22,12 +22,12 @@ It has no story and the game itself has the player controlling a 'Snake' which c
 The objective is to eat as many pellets as possible without consuming yourself or hitting the walls
 of the game. 
 
-##Target Platform 
+## Target Platform 
 The target platform for the game is any computer that can
 run C# applications and has a functional keyboard to
 control the movements of the snake.
 
-##Visual Style 
+## Visual Style 
 The visual style of the game is absolutely minimalist,
 the snake is made of  plain black circles as such:
 
@@ -41,7 +41,7 @@ The background of the game is a plain grey board as such:
 
 [image?]
 
-##Audio Style 
+## Audio Style 
 The game has no audio functions and is played mute.
 ***
 
