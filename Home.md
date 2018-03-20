@@ -11,6 +11,9 @@ Team 3 are:
 	4. Chun Wei
 	5. Li Wei
 
+1. Mubashir
+2. Tasdid
+
 ***
 
 # Overview of the gameplay
