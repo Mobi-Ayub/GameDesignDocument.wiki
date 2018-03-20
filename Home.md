@@ -54,7 +54,15 @@ The game starts with an initial screen which is also the only screen of the snak
 ***
 
 # User interface
-
+![User-Interface](Description.png)
+The user-interface of Snake game using a simple format, which contain a start or pause button, score display, game display and a button that can give different situation(eg. give more food in the game).
+![User-Interface](Darebutton.PNG)
+![User-Interface](getfood.PNG)
+When you click this button, it will show you different situation. But, when it show "have some food:)", you may get more food in the game before game start or while playing.  
+![User-Interface](Hitself-IF.PNG)
+It will show "Hit SELF - GAME OVER" when you loose the game with hitting the snake itself.
+![User-Interface](HitWall-IF.PNG)
+It will show "Hit WALL - GAME OVER" when you loose the game with hitting the wall.
 
 ***
 # Gameplay
