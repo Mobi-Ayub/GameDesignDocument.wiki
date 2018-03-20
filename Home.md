@@ -17,7 +17,7 @@ The game starts with an initial screen which is also the only screen of the snak
 ***
 
 # User interface
-
+![User-Interface](Description.png)
 
 ***
 # Gameplay
