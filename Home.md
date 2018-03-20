@@ -19,11 +19,7 @@ _Development Project 1: Tools and Practices_ members of Team 3 are:
 
 ## Description and Overview
 
-[[images/SnakeGame.PNG]]
-
 ![](wiki/SnakeGame.PNG)
-
-[Image]
 
 The game _**Snake**_ is based on an old platform game played on Nokia phones in the 90s. 
 It has no story and the game itself has the player controlling a 'Snake' which can be moved around. 
