@@ -17,9 +17,9 @@ _Development Project 1: Tools and Practices_ members of Team 3 are:
 
 # Overview of the gameplay
 
-## Description and Overview
+## Description and Overview!
 
-![](wiki/SnakeGame.PNG)
+[](images/SnakeGame.PNG)
 
 The game _**Snake**_ is based on an old platform game played on Nokia phones in the 90s. 
 It has no story and the game itself has the player controlling a 'Snake' which can be moved around. 
@@ -35,15 +35,15 @@ control the movements of the snake.
 The visual style of the game is absolutely minimalist,
 the snake is made of  plain black circles as such:
 
-[image?]
+[](images/Snake.PNG)
 
 The pellets are made of smaller purple circles as such:
 
-[image?]. 
+[](images/Pellets.PNG)
 
 The background of the game is a plain grey board as such:
 
-[image?]
+[](images/Background.PNG)
 
 ## Audio Style 
 The game has no audio functions and is played mute.
