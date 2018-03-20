@@ -1,7 +1,5 @@
 # Team and Title Details
 
-![](images/SnakeGame.PNG)
-
 ![](wiki/flower.jpg)
 
 The title of the project is _**Snake**_. 
