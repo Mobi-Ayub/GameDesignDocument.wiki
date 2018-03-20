@@ -22,12 +22,15 @@ of the game.
 
 The target platform for the game is any computer that can
 run C# applications and has a functional keyboard to
-control movement.
+control the movements of the snake.
 
-The visual style of the game is absolute minimalism,
-the snake is made of black circles [image?] and the pellets 
-are made of purple circles [image?]. 
-The background of the game is a plain grey board. [image?]
+The visual style of the game is absolutely minimalist,
+the snake is made of  plain black circles as such:
+[image?]
+The pellets are made of smaller purple circles as such:
+[image?]. 
+The background of the game is a plain grey board as such:
+[image?]
 
 The game has no audio functions and is played mute.
 ***
