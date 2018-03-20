@@ -1,6 +1,7 @@
 # Team and Title Details
 
 ![](wiki/flower.jpg)
+
 The title of the project is _**'Snake'**_. 
 This project is being undertaken by students of Team 3 in
 'Development Project 1: Tools and Practices' members of 
