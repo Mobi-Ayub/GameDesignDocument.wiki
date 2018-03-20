@@ -15,6 +15,23 @@ _Development Project 1: Tools and Practices_ members of Team 3 are:
 
 # Overview of the gameplay
 
+The game 'Snake' is based on an old platform game
+played on Nokia phones in the 90s. It has no story and the 
+game itself has the player controlling a 'Snake' which
+can be moved around. The objective is to eat as many pellets
+as possible without consuming yourself or hitting the walls
+of the game. 
+
+The target platform for the game is any computer that can
+run C# applications and has a functional keyboard to
+control movement.
+
+The visual style of the game is absolute minimalism,
+the snake is made of black circles [image?] and the pellets 
+are made of purple circles [image?]. 
+The background of the game is a plain grey board. [image?]
+
+The game has no audio functions and is played mute.
 ***
 
 # Game screens and flow
