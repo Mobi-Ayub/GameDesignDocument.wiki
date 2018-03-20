@@ -26,11 +26,17 @@ control the movements of the snake.
 
 The visual style of the game is absolutely minimalist,
 the snake is made of  plain black circles as such:
+
 [image?]
+
 The pellets are made of smaller purple circles as such:
+
 [image?]. 
+
 The background of the game is a plain grey board as such:
+
 [image?]
+
 
 The game has no audio functions and is played mute.
 ***
